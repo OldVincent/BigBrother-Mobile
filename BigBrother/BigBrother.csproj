@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net8.0-android</TargetFramework>
+        <SupportedOSPlatformVersion>21</SupportedOSPlatformVersion>
+        <OutputType>Exe</OutputType>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <ApplicationId>edu.jsk.BigBrother</ApplicationId>
+        <ApplicationVersion>1</ApplicationVersion>
+        <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+        <AndroidHttpClientHandlerType>Xamarin.Android.Net.AndroidClientHandler</AndroidHttpClientHandlerType>
+        <AndroidTlsProvider>btls</AndroidTlsProvider>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+      <AndroidLinkMode>None</AndroidLinkMode>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+      <AndroidLinkMode>Full</AndroidLinkMode>
+    </PropertyGroup>
+    <ItemGroup>
+      <PackageReference Include="AsyncToolbox" Version="0.1.0" />
+      <PackageReference Include="AWSSDK.Rekognition" Version="3.7.303.3" />
+      <PackageReference Include="Azure.Security.KeyVault.Secrets" Version="4.6.0" />
+      <PackageReference Include="Emgu.CV" Version="4.9.0.5494" />
+      <PackageReference Include="Emgu.CV.runtime.xamarin.mini.android" Version="4.9.0.5494" />
+      <PackageReference Include="Google.Apis" Version="1.68.0" />
+      <PackageReference Include="Microsoft.CognitiveServices.Speech" Version="1.38.0" />
+      <PackageReference Include="Microsoft.Extensions.Logging" Version="9.0.0-preview.5.24306.7" />
+      <PackageReference Include="MyCobotSharp" Version="0.1.2" />
+      <PackageReference Include="OpenAI-DotNet" Version="8.2.2" />
+      <PackageReference Include="Xamarin.AndroidX.Activity" Version="1.9.0.3" />
+      <PackageReference Include="Xamarin.AndroidX.Core" Version="1.13.1.2" />
+      <PackageReference Include="Xamarin.Essentials" Version="1.8.1" />
+    </ItemGroup>
+    <ItemGroup>
+      <Reference Include="SpotSharp">
+        <HintPath>..\..\..\Pygmalions\SpotSharp\SpotSharp\bin\Release\net8.0\SpotSharp.dll</HintPath>
+      </Reference>
+    </ItemGroup>
+</Project>
